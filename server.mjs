@@ -64,9 +64,10 @@ async function connectLive(input) {
   status('connecting', `Đang kết nối @${username}...`);
 
   const connection = new TikTokLiveConnection(username, {
-    processInitialData: false,
-    enableExtendedGiftInfo: true
-  });
+  signApiKey: process.env.SIGN_API_KEY,
+  processInitialData: false,
+  enableExtendedGiftInfo: true
+});
   liveConnection = connection;
 
   connection.on(WebcastEvent.FOLLOW, data => {
