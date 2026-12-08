@@ -1,0 +1,13 @@
+{
+  "name": "tiktok-live-sound-alert-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node server.mjs" },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "express": "^4.21.2",
+    "ws": "^8.18.0",
+    "tiktok-live-connector": "^2.5.0"
+  }
+}
